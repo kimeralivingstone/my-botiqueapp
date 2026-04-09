@@ -1,0 +1,65 @@
+$blue: grey;
+$green: green;
+$red: red;
+$white: yellow;
+
+body {
+  margin: 0;
+  background: $blue;
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: auto 1fr auto; // left | center | right
+  align-items: center;
+  padding: 10px 20px;
+}
+
+// LEFT (logo)
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 40px;
+  color: $white;
+}
+
+.logo-pic {
+  width: 70px;
+  margin-right: 10px;
+}
+
+// CENTER (links)
+.links {
+  display: flex;
+  justify-content: center; // centers links in middle column
+}
+
+.links a {
+  margin: 0 15px;
+  color: $white;
+  text-decoration: none;
+}
+
+// RIGHT (buttons)
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login {
+  background-color: $red;
+  color: $green;
+}
+
+.start {
+  background-color: $green;
+  color: $red;
+}

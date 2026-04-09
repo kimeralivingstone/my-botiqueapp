@@ -1,0 +1,27 @@
+.motor {
+    height: 200px;
+    gap: 8px;
+    width: 500px;
+}
+.left { 
+    width: 200px;
+    background-color: peru;
+    color: white;
+    float: left;
+}
+.right {
+    width: 200px;
+    background-color: yellow;
+    color: white;
+    float: left;
+}
+.center {
+    width: 300px;
+    background-color:red;
+    color: white;
+    clear: all;
+}
+.kenya {
+    max-width: 200px;
+    max-height: 200px;
+}

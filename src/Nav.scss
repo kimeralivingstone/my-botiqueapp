@@ -1,0 +1,81 @@
+$grey : grey;
+$purple: purple;
+$width: 50%;
+$height: 800px;
+
+
+.left {
+    width: $width;
+    height: $height;
+    
+    float: left;
+    background-image: linear-gradient(0deg, pink, blue);
+    
+}
+.right {
+    height: $height;
+    width: $width;
+    background-image: url("OIP (1).webp");
+    float: right;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('OIP (1).webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+}
+.logo {
+    color: $purple;
+    margin-left: 70px;
+    font-size: 35px;
+}
+.welcome {
+    color: $purple;
+    margin-left: 70px;
+    font-size: 30px;
+}
+.email {
+    margin-left: 70px;
+    border-radius: 8px;
+    height: 40px;
+    width: 350px;
+    margin-bottom: 15px;
+}
+.word {
+    margin-left: 70px;
+    border-radius: 8px;
+    height: 40px;
+    width: 350px;
+    margin-bottom: 15px;
+}
+.forgot {
+    margin-bottom: 10px;
+    font-size: 14px;
+    margin-left: 324px;
+}
+.login-btn {
+    margin-bottom: 20px;
+    margin-left: 70px;
+    border-radius: 8px;
+    height: 50px;
+    width: 350px;
+    color: white;
+    background-color: black;
+}
+.sign {
+      color: $purple;
+    margin-left: 70px;
+    
+}
+.right-title {
+    margin-left: 70px;
+       color: white;
+    margin-right: 50px;
+    font-size: 40px;
+
+}
+.right-data {
+       margin-left: 70px;
+       color: white;
+    margin-right: 50px;
+    
+}

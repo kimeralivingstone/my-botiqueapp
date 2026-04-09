@@ -1,25 +1,27 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import logo from "./download.webp";
+import "./App.scss";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <nav className="nav">
+        <div className="logo">
+          <img src={logo} alt="logo" className="logo-pic" />
+          <span>Good Shirt Inc</span>
+        </div>
+
+        <div className="links">
+          <a href="https://ugandawildlife.org/">Features</a>
+          <a href="https://ura.go.ug/en/">Pricing</a></div>
+
+          <div className="actions">
+            <button className="login">Login</button>
+            <button className="start">Start Now</button>
+          </div>
+        
+      </nav>
+    </>
   );
 }
 
