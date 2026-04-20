@@ -3,6 +3,7 @@ import "./Header.scss";
 import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import Success from "./Success";
 import Result from "./Result";
+import ProductDetails from "./ProductDetails";
 const Header: React.FC = () => {
   return (
     <>
@@ -27,6 +28,7 @@ const Header: React.FC = () => {
             <Link to="/get-started"><button className="GetStarted">Get Started</button></Link>
         <Routes>
           <Route path="/" element={<Success/>} />
+          <Route path="/products/:id" element={<ProductDetails/>} />
         </Routes>
         </BrowserRouter>
       

@@ -18,7 +18,7 @@ const root = ReactDOM.createRoot(
 );
 root.render(
   
-  <Car/>
+  <Header/>
   
 );
 

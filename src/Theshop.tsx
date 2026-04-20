@@ -8,7 +8,7 @@ function Theshop( {image, title} : {image:string, title:string}) {
     <h3>{title}</h3>
     
     
-    <Car/>
+    {/* <Car/> */}
     <button>Shop Now</button>
   </div>
   </>;

@@ -1,0 +1,25 @@
+.productPage {
+ display: flex;
+ gap: 40px;
+ padding-bottom: 40px;
+}
+.leftblock {
+    flex-shrink: 0;
+    width: 100px;
+}
+.rightblock {
+    margin-left: 700px;
+    flex: 1;
+}
+.productImg {
+    width: 600px;
+    height: 600px;
+
+}
+.buy {
+    background-color: blue;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
